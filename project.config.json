@@ -1,1 +1,14 @@
-{"appid":"wx5c72698ec8b7d6b8","compileType":"game","condition":{},"description":"消消农场 — 字母与美国地标三张消除小游戏","libVersion":"3.4.0","projectname":"消消农场","setting":{"es6":true,"minified":true,"postcss":true,"urlCheck":false}}
+{
+  "appid": "wx0000000000000000",
+  "compileType": "game",
+  "condition": {},
+  "description": "消消农场 — 字母与美国地标三张消除小游戏",
+  "libVersion": "3.4.0",
+  "projectname": "消消农场",
+  "setting": {
+    "es6": true,
+    "minified": true,
+    "postcss": true,
+    "urlCheck": false
+  }
+}
